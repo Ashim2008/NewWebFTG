@@ -1,0 +1,22 @@
+# Core dependencies
+telethon >= 1.10.6
+future-fstrings
+aiohttp_jinja2
+pythondialog
+heroku3
+gitpython
+babel
+meval >= 2.4
+
+# Module dependencies  
+lyricsgenius
+speedtest-cli >= 2.1.0
+pyowm
+pyyandextranslateapi
+pyfiglet
+git+https://gitlab.com/mattia.basaglia/tgs@master
+gtts
+hachoir
+coffeehouse >= 2.2.0
+asyncurban
+search-engine-parser >= 0.5.3
